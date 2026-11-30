@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { UserRole, ContactStatus } from "@/generated/prisma/enums";
+import { UserRole, ContactStatus, QuoteRequestStatus } from "@/generated/prisma/enums";
 import { db } from "@/lib/db/client";
 import { requirePermission } from "@/lib/auth/session";
 import { AppError, runAction, type ActionResult } from "@/lib/errors";
@@ -94,5 +94,27 @@ export async function setUserRole(input: unknown): Promise<ActionResult> {
       );
     });
     revalidatePath("/admin/equipe");
+  });
+}
+
+// ---------------------------------------------------------------- Demandes de devis
+
+const requestStatusSchema = z.object({ id: z.string().min(1), status: z.enum(QuoteRequestStatus) });
+
+export async function updateQuoteRequestStatus(input: unknown): Promise<ActionResult> {
+  return runAction(async () => {
+    const actor = await requirePermission("quotes:write");
+    const { id, status } = requestStatusSchema.parse(input);
+    const before = await db.quoteRequest.findUnique({ where: { id }, select: { status: true } });
+    if (!before) throw new AppError("NOT_FOUND", "Demande introuvable.");
+    await db.quoteRequest.update({ where: { id }, data: { status } });
+    await recordAudit({
+      actorId: actor.id,
+      action: "quote_request.status_change",
+      entityType: "QuoteRequest",
+      entityId: id,
+      data: { from: before.status, to: status },
+    });
+    revalidatePath("/admin/demandes");
   });
 }

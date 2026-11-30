@@ -5,6 +5,7 @@ import { SideNav, type SideNavItem } from "@/components/layout/side-nav";
 /** Modules livrés uniquement ; chaque entrée est filtrée par permission. */
 const ITEMS: (SideNavItem & { permission: Permission })[] = [
   { href: "/admin", label: "Tableau de bord", exact: true, permission: "dashboard:view" },
+  { href: "/admin/demandes", label: "Demandes de devis", permission: "quotes:read" },
   { href: "/admin/messages", label: "Messages", permission: "messages:read" },
   { href: "/admin/parametres", label: "Paramètres", permission: "settings:write" },
   { href: "/admin/equipe", label: "Utilisateurs internes", permission: "staff:manage" },

@@ -38,7 +38,7 @@ export function MobileMenu({ items }: { items: NavItem[] }) {
             </Dialog.Close>
           </div>
           <Dialog.Title className="sr-only">Menu principal</Dialog.Title>
-          <Dialog.Description className="sr-only">Navigation du site GC3D</Dialog.Description>
+          <Dialog.Description className="sr-only">Navigation du site GC Studio</Dialog.Description>
           <nav aria-label="Navigation principale" className="flex-1 overflow-y-auto p-2">
             <ul className="grid gap-1">
               {items.map((item) => {

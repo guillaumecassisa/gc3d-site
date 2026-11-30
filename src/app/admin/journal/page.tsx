@@ -8,6 +8,7 @@ const ACTION_LABELS: Record<string, string> = {
   "settings.update": "Paramètres modifiés",
   "message.status_change": "Statut de message modifié",
   "user.role_change": "Rôle modifié",
+  "quote_request.status_change": "Statut de demande modifié",
 };
 
 export default async function AuditPage() {

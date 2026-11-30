@@ -106,7 +106,7 @@ export type SettingValue<K extends SettingKey> = z.infer<(typeof SETTINGS)[K]>;
 /** Valeurs initiales : uniquement des informations connues et vérifiables. */
 export const DEFAULT_SETTINGS: { [K in SettingKey]: SettingValue<K> } = {
   company: {
-    tradeName: "GC3D",
+    tradeName: "GC Studio",
     legalName: null,
     legalForm: "Entrepreneur individuel (micro-entreprise)",
     siret: null,
@@ -129,8 +129,8 @@ export const DEFAULT_SETTINGS: { [K in SettingKey]: SettingValue<K> } = {
   },
   branding: {
     slogan: "IMPRESSION 3D & PRODUITS PERSONNALISÉS",
-    tagline: "GC3D — Donnons forme à vos idées.",
-    heroTitle: "GC3D — Donnons forme à vos idées.",
+    tagline: "GC Studio — Donnons forme à vos idées.",
+    heroTitle: "GC Studio — Donnons forme à vos idées.",
     heroDescription:
       "Gravure laser, découpe laser, impression UV et impression 3D. Découvrez des créations personnalisées et des solutions de fabrication sur mesure.",
     footerDescription:

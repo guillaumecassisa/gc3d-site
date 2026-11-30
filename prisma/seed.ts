@@ -1,5 +1,5 @@
 /**
- * Initialisation de la base GC3D (idempotent : peut être relancé sans doublon).
+ * Initialisation de la base GC Studio (idempotent : peut être relancé sans doublon).
  *
  *   npm run db:seed
  *
@@ -20,7 +20,9 @@ import { DEFAULT_SETTINGS } from "../src/features/settings/schema";
 import { LEGAL_DRAFT_NOTICE, LEGAL_PAGES, MATERIALS, TECHNOLOGIES, slugify } from "./seed-data";
 
 const db = new PrismaClient({
-  adapter: new PrismaPg(pgConnectionConfig(process.env.DATABASE_URL!), { schema: process.env.DATABASE_SCHEMA ?? "public" }),
+  adapter: new PrismaPg(pgConnectionConfig(process.env.DATABASE_URL!), {
+    schema: process.env.DATABASE_SCHEMA ?? "public",
+  }),
 });
 
 async function seedTechnologiesAndCategories() {
@@ -146,7 +148,7 @@ async function seedOwner() {
   const user = await db.user.create({
     data: {
       email,
-      name: process.env.SEED_OWNER_NAME ?? "Administrateur GC3D",
+      name: process.env.SEED_OWNER_NAME ?? "Administrateur GC Studio",
       role: "OWNER",
       emailVerified: true,
     },

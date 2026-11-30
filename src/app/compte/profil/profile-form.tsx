@@ -48,7 +48,7 @@ export function ProfileForm({ defaults }: { defaults: Values }) {
           className="mt-0.5 size-5 accent-[var(--gc-orange)]"
           {...form.register("marketingOptIn")}
         />
-        <span>Je souhaite recevoir les nouveautés GC3D par e-mail (désinscription possible à tout moment).</span>
+        <span>Je souhaite recevoir les nouveautés GC Studio par e-mail (désinscription possible à tout moment).</span>
       </label>
       <Button type="submit" disabled={pending} className="w-fit">
         {pending ? <Loader2 className="animate-spin" aria-hidden /> : null}

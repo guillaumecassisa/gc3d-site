@@ -7,7 +7,7 @@ export const buttonVariants = cva(
   {
     variants: {
       variant: {
-        /** Achat / action principale — orange GC3D */
+        /** Achat / action principale — orange GC Studio */
         accent: "bg-accent text-accent-foreground hover:bg-gc-orange-hover",
         primary: "bg-primary text-primary-foreground hover:bg-gc-anthracite",
         outline: "border border-foreground/15 bg-background hover:bg-muted",

@@ -12,7 +12,7 @@ import { sendEmail } from "@/lib/email/send";
  * persistée en base, vérification d'e-mail et réinitialisation sécurisée.
  */
 export const auth = betterAuth({
-  appName: "GC3D",
+  appName: "GC Studio",
   baseURL: env.APP_URL,
   secret: env.BETTER_AUTH_SECRET,
   database: prismaAdapter(db, { provider: "postgresql" }),
@@ -62,7 +62,7 @@ export const auth = betterAuth({
         template: "password-reset",
         subject: "Réinitialisation de votre mot de passe",
         blocks: [
-          { type: "paragraph", text: "Vous avez demandé à réinitialiser le mot de passe de votre compte GC3D." },
+          { type: "paragraph", text: "Vous avez demandé à réinitialiser le mot de passe de votre compte GC Studio." },
           { type: "button", label: "Choisir un nouveau mot de passe", href: url },
           {
             type: "small",
@@ -85,7 +85,7 @@ export const auth = betterAuth({
         blocks: [
           {
             type: "paragraph",
-            text: `Bienvenue chez GC3D${user.name ? `, ${user.name}` : ""} ! Confirmez votre adresse pour sécuriser votre compte.`,
+            text: `Bienvenue chez GC Studio${user.name ? `, ${user.name}` : ""} ! Confirmez votre adresse pour sécuriser votre compte.`,
           },
           { type: "button", label: "Confirmer mon adresse", href: url },
           { type: "small", text: "Ce lien est valable 24 heures." },

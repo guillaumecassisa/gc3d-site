@@ -15,10 +15,10 @@ export default async function AdminDashboard() {
   const user = await requireStaffPage("dashboard:view", "/admin");
   const since = daysAgo(30);
 
-  const [newMessages, customers30d, products, notifications, readiness] = await Promise.all([
+  const [newMessages, customers30d, newRequests, notifications, readiness] = await Promise.all([
     db.contactMessage.count({ where: { status: "NEW" } }),
     db.user.count({ where: { role: "CUSTOMER", createdAt: { gte: since } } }),
-    db.product.count({ where: { status: "ACTIVE" } }),
+    db.quoteRequest.count({ where: { status: "NEW" } }),
     db.notification.findMany({
       where: { audience: "STAFF", readAt: null },
       orderBy: { createdAt: "desc" },
@@ -39,7 +39,7 @@ export default async function AdminDashboard() {
       <div className="grid gap-4 sm:grid-cols-3">
         <Kpi label="Messages non traités" value={newMessages} href="/admin/messages" />
         <Kpi label="Nouveaux clients (30 j)" value={customers30d} />
-        <Kpi label="Produits actifs" value={products} />
+        <Kpi label="Demandes de devis à traiter" value={newRequests} href="/admin/demandes" />
       </div>
 
       <div className="grid gap-6 xl:grid-cols-2">

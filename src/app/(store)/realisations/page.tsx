@@ -5,7 +5,7 @@ import { RealisationsGrid } from "./grid";
 
 export const metadata: Metadata = {
   title: "Nos réalisations",
-  description: "Créations GC3D en gravure laser, découpe laser, impression UV et impression 3D.",
+  description: "Créations GC Studio en gravure laser, découpe laser, impression UV et impression 3D.",
   alternates: { canonical: "/realisations" },
 };
 

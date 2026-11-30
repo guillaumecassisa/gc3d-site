@@ -3,14 +3,14 @@ import Link from "next/link";
 import { cn } from "@/lib/utils";
 
 /**
- * Logos officiels GC3D, intégrés tels quels (proportions d'origine conservées).
+ * Logos officiels GC Studio, intégrés tels quels (proportions d'origine conservées).
  * - horizontal : logo complet (symbole + nom + slogan), zones larges
  * - icon : symbole seul, petits espaces
  */
 const SOURCES = {
   horizontal: {
-    dark: { src: "/assets/branding/gc3d-logo-noir.png", w: 1254, h: 400 },
-    light: { src: "/assets/branding/gc3d-logo-blanc.png", w: 1254, h: 400 },
+    dark: { src: "/assets/branding/gc-studio-fixe.png", w: 537, h: 177 },
+    light: { src: "/assets/branding/gc-studio-blanc.png", w: 537, h: 177 },
   },
   icon: {
     dark: { src: "/assets/branding/gc3d-icone-noir.png", w: 474, h: 393 },
@@ -37,7 +37,7 @@ export function Logo({
   return (
     <Image
       src={s.src}
-      alt={variant === "horizontal" ? "GC3D — Impression 3D & produits personnalisés" : "GC3D"}
+      alt={variant === "horizontal" ? "GC Studio — Impression 3D & produits personnalisés" : "GC Studio"}
       width={width}
       height={height}
       priority={priority}

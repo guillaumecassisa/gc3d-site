@@ -6,7 +6,7 @@ import { PageSkeleton, RequireStaff } from "@/components/auth/gates";
 import { Logo } from "@/components/layout/logo";
 
 export const metadata: Metadata = {
-  title: { default: "Administration", template: "%s | Administration GC3D" },
+  title: { default: "Administration", template: "%s | Administration GC Studio" },
   robots: { index: false, follow: false },
 };
 
@@ -15,7 +15,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     <div className="bg-muted min-h-dvh lg:grid lg:grid-cols-[16rem_1fr]">
       <aside className="bg-surface-dark px-4 py-4 text-white lg:sticky lg:top-0 lg:h-dvh lg:overflow-y-auto lg:py-6">
         <div className="mb-4 flex items-center justify-between lg:mb-8">
-          <Link href="/admin" className="flex items-center gap-3" aria-label="Administration GC3D">
+          <Link href="/admin" className="flex items-center gap-3" aria-label="Administration GC Studio">
             <Logo variant="icon" tone="light" height={32} />
             <span className="text-sm font-semibold tracking-wide">Administration</span>
           </Link>

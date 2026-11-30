@@ -9,7 +9,7 @@ export const FEATURES = {
   search: false, // Phase 2
   favorites: false, // Phase 3
   cart: false, // Phase 3
-  customQuote: false, // Phase 5 — « Sur mesure »
+  customQuote: true, // « Sur mesure » : impression 3D par fichier livrée ; laser/UV via contact
   portfolio: true,
   contact: true,
 } as const;

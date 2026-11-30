@@ -139,7 +139,7 @@ export default async function HomePage() {
             <h2 className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">Vous avez un fichier ou une idée ?</h2>
             <p className="text-muted-foreground mt-4">
               {FEATURES.customQuote
-                ? "Décrivez votre projet et joignez vos fichiers (STL, 3MF, SVG, DXF, PDF, images). Nous étudions la faisabilité et vous adressons une proposition chiffrée avant toute fabrication."
+                ? "Déposez votre fichier 3D (STL, OBJ, 3MF) : vous voyez la pièce et ses dimensions, choisissez la matière, et l'atelier vous adresse un devis avant toute fabrication."
                 : "Décrivez votre projet : nous étudions la faisabilité et revenons vers vous avec une proposition avant toute fabrication."}
             </p>
             <Button asChild variant="primary" size="lg" className="mt-6">

@@ -7,7 +7,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { SideNav, type SideNavItem } from "@/components/layout/side-nav";
 
 export const metadata: Metadata = {
-  title: { default: "Mon compte", template: "%s | Mon compte GC3D" },
+  title: { default: "Mon compte", template: "%s | Mon compte GC Studio" },
   robots: { index: false },
 };
 

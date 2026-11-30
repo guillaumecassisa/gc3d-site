@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "GC3D — Impression 3D & produits personnalisés",
-    short_name: "GC3D",
+    name: "GC Studio — Impression 3D & produits personnalisés",
+    short_name: "GC Studio",
     description: "Gravure laser, découpe laser, impression UV et impression 3D.",
     start_url: "/",
     display: "standalone",

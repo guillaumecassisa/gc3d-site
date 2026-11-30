@@ -55,7 +55,7 @@ export async function submitContact(input: unknown): Promise<ActionResult<{ id: 
       await sendEmail({
         to: env.STAFF_NOTIFICATION_EMAIL,
         template: "staff-contact",
-        subject: `[GC3D] ${CONTACT_SUBJECTS[data.subject]} — ${data.name}`,
+        subject: `[GC Studio] ${CONTACT_SUBJECTS[data.subject]} — ${data.name}`,
         blocks: [
           { type: "paragraph", text: `${data.name} (${data.email}${data.phone ? `, ${data.phone}` : ""}) a écrit :` },
           { type: "paragraph", text: data.message },

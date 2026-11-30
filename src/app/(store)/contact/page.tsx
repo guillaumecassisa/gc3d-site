@@ -6,7 +6,7 @@ import { ContactForm } from "./contact-form";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Une question, un projet personnalisé ou une demande professionnelle ? Écrivez à GC3D.",
+  description: "Une question, un projet personnalisé ou une demande professionnelle ? Écrivez à GC Studio.",
   alternates: { canonical: "/contact" },
 };
 

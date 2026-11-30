@@ -5,7 +5,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
   return (
     <div className="bg-muted flex min-h-dvh flex-col">
       <header className="container-gc flex h-16 items-center">
-        <Link href="/" aria-label="GC3D — accueil">
+        <Link href="/" aria-label="GC Studio — accueil">
           <Logo variant="horizontal" height={36} priority />
         </Link>
       </header>

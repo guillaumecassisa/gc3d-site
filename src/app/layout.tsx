@@ -16,17 +16,17 @@ const appUrl = process.env.APP_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
   metadataBase: new URL(appUrl),
   title: {
-    default: "GC3D — Impression 3D & produits personnalisés",
-    template: "%s | GC3D",
+    default: "GC Studio — Impression 3D & produits personnalisés",
+    template: "%s | GC Studio",
   },
   description:
     "Gravure laser, découpe laser, impression UV et impression 3D : créations personnalisées et fabrication sur mesure.",
-  applicationName: "GC3D",
+  applicationName: "GC Studio",
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    siteName: "GC3D",
-    images: [{ url: "/assets/branding/og-default.png", width: 1200, height: 630, alt: "GC3D" }],
+    siteName: "GC Studio",
+    images: [{ url: "/assets/branding/og-default.png", width: 1200, height: 630, alt: "GC Studio" }],
   },
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false },
